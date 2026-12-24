@@ -3,6 +3,7 @@ from .analysis import adj_pvals, run, run_cci, run_lr_go
 from .edges import get_edges
 from .gridding import create_grid, grid
 from .ligand_receptors import LRPairs, load_lrs, lr_pairs, read_lr_pairs
+from .response import run_response, signature_overlap
 
 __all__ = [
     "LR_FEATURES",
@@ -20,4 +21,6 @@ __all__ = [
     "run",
     "run_cci",
     "run_lr_go",
+    "run_response",
+    "signature_overlap",
 ]
